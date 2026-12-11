@@ -552,7 +552,7 @@ docker run -d -p 80:8080 -e WORKER_CLASS="uvicorn.workers.UvicornH11Worker" myim
 
 Workers silent for more than this many seconds are killed and restarted.
 
-Read more about it in the [Gunicorn docs: timeout](https://docs.gunicorn.org/en/stable/settings.html#timeout).
+Read more about it in the [Gunicorn docs: timeout](https://gunicorn.org/reference/settings/#timeout).
 
 By default, set to `120`.
 
@@ -568,7 +568,7 @@ docker run -d -p 80:8080 -e TIMEOUT="20" myimage
 
 The number of seconds to wait for requests on a Keep-Alive connection.
 
-Read more about it in the [Gunicorn docs: keepalive](https://docs.gunicorn.org/en/stable/settings.html#keepalive).
+Read more about it in the [Gunicorn docs: keepalive](https://gunicorn.org/reference/settings/#keepalive).
 
 By default, set to `2`.
 
@@ -582,7 +582,7 @@ docker run -d -p 80:8080 -e KEEP_ALIVE="20" myimage
 
 Timeout for graceful workers restart.
 
-Read more about it in the [Gunicorn docs: graceful-timeout](https://docs.gunicorn.org/en/stable/settings.html#graceful-timeout).
+Read more about it in the [Gunicorn docs: graceful-timeout](https://gunicorn.org/reference/settings/#graceful_timeout).
 
 By default, set to `120`.
 
@@ -624,11 +624,11 @@ docker run -d -p 80:8080 -e ERROR_LOG= myimage
 
 Any additional command line settings for Gunicorn can be passed in the `GUNICORN_CMD_ARGS` environment variable.
 
-Read more about it in the [Gunicorn docs: Settings](https://docs.gunicorn.org/en/stable/settings.html#settings).
+Read more about it in the [Gunicorn docs: Settings](https://gunicorn.org/reference/settings/#settings).
 
 These settings will have precedence over the other environment variables and any Gunicorn config file.
 
-For example, if you have a custom TLS/SSL certificate that you want to use, you could copy them to the Docker image or mount them in the container, and set [`--keyfile` and `--certfile`](http://docs.gunicorn.org/en/latest/settings.html#ssl) to the location of the files, for example:
+For example, if you have a custom TLS/SSL certificate that you want to use, you could copy them to the Docker image or mount them in the container, and set [`--keyfile` and `--certfile`](https://gunicorn.org/reference/settings/#ssl) to the location of the files, for example:
 
 ```bash
 docker run -d -p 80:8080 -e GUNICORN_CMD_ARGS="--keyfile=/secrets/key.pem --certfile=/secrets/cert.pem" -e PORT=443 myimage
