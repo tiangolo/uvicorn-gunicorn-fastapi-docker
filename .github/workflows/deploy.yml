@@ -19,12 +19,8 @@ jobs:
             python_version: "3.11"
           - name: python3.11
             python_version: "3.11"
-          - name: python3.10
-            python_version: "3.10"
           - name: python3.11-slim
             python_version: "3.11"
-          - name: python3.10-slim
-            python_version: "3.10"
       fail-fast: true
     runs-on: ubuntu-latest
     steps:
