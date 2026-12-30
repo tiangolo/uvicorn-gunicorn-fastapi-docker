@@ -44,6 +44,7 @@
 
 ### Internal
 
+* 🔥 Drop support for Python 3.10. PR [#519](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/519) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#506](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/506) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#499](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/499) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#495](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/495) by [@dependabot[bot]](https://github.com/apps/dependabot).
