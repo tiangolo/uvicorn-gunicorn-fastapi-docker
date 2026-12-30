@@ -11,14 +11,14 @@ Read more about it below.
 ## Supported tags and respective `Dockerfile` links
 
 * [`python3.11`, `latest` _(Dockerfile)_](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/blob/master/docker-images/python3.11.dockerfile)
-* [`python3.10`, _(Dockerfile)_](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/blob/master/docker-images/python3.10.dockerfile)
 * [`python3.11-slim` _(Dockerfile)_](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/blob/master/docker-images/python3.11-slim.dockerfile)
-* [`python3.10-slim` _(Dockerfile)_](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/blob/master/docker-images/python3.10-slim.dockerfile)
 
 ## Deprecated tags
 
 🚨 These tags are no longer supported or maintained, they are removed from the GitHub repository, but the last versions pushed might still be available in Docker Hub if anyone has been pulling them:
 
+* `python3.10`
+* `python3.10-slim`
 * `python3.9`
 * `python3.9-slim`
 * `python3.8`
@@ -32,6 +32,8 @@ Read more about it below.
 
 The last date tags for these versions are:
 
+* `python3.10-2026-12-30`
+* `python3.10-slim-2026-12-30`
 * `python3.9-2025-11-09`
 * `python3.9-slim-2025-11-09`
 * `python3.8-2024-11-02`
