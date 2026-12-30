@@ -4,6 +4,7 @@
 
 ### Upgrades
 
+* ⬆️ Upgrade FastAPI to 0.162.5. PR [#518](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/518) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump gunicorn from 26.2.0 to 27.0.1. PR [#509](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/509) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump uvicorn from 0.52.4 to 0.54.0. PR [#500](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/500) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump gunicorn from 26.0.0 to 26.2.0. PR [#494](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/494) by [@dependabot[bot]](https://github.com/apps/dependabot).
