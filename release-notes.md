@@ -41,6 +41,7 @@
 
 ### Docs
 
+* 📝 Fix broken links and typos in the README. PR [#520](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/520) by [@tiangolo](https://github.com/tiangolo).
 * 📝 Deprecate this Docker image, use Uvicorn with `--workers` ✨. PR [#303](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/303) by [@tiangolo](https://github.com/tiangolo).
 * 📝 Add security policy. PR [#283](https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker/pull/283) by [@tiangolo](https://github.com/tiangolo).
 
